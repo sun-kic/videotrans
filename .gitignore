@@ -1,0 +1,38 @@
+# Virtual environments
+venv/
+env/
+.conda/
+envs/
+
+# Config with secrets
+.env
+
+# Temporary files
+temp/
+output/
+*.wav
+*.mp3
+
+# Video files (too large for git)
+*.mp4
+*.mkv
+*.avi
+*.mov
+
+# Python
+*.pyc
+__pycache__/
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
